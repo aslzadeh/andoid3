@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- سرور gPos روی شبکه‌ی داخلی کافه و با http کار می‌کند (هرگز روی اینترنت باز نیست). -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
